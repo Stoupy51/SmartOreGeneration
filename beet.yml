@@ -44,7 +44,7 @@ pipeline:
 # Generic dict which holds extra information usable by plugins
 meta:
     # List of supported Minecraft versions
-    mc_supports: ["26.4", "infinite"]
+    mc_supports: ["26.4", "26.4.1", "infinite"]
 
     # StewBeet specific configuration
     stewbeet:
