@@ -1,9 +1,9 @@
 {
 	"pack": {
-		"pack_format": 121,
-		"description": "SmartOreGeneration [1.7.4] by Stoupy51",
+		"pack_format": 129,
+		"description": "SmartOreGeneration [1.7.5] by Stoupy51",
 		"min_format": [
-			121,
+			129,
 			0
 		],
 		"max_format": [
